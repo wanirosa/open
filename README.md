@@ -8,4 +8,4 @@ Main game source code lives in a private repository.
 
 ---
 
-Contact: wani.choi@tosspayments.com
+Contact: waniro.ad@gmail.com
